@@ -58,7 +58,7 @@ ros2 run micro_ros_setup create_agent_ws.sh && ros2 run micro_ros_setup build_ag
 
 ## Real robot
 
-1. Flash `Armada_robot/armada_esp_micro_ros/armada_esp_micro_ros.ino` (see [its header](../Armada_robot/armada_esp_micro_ros/armada_esp_micro_ros.ino)):
+1. Flash `Armada_robot/armada_esp_micro_ros/armada_esp_micro_ros.ino` (see [its header](../../Armada_robot/armada_esp_micro_ros/armada_esp_micro_ros.ino)):
    a **different `ROBOT_NAME` for each robot**, your Wi-Fi, the PC's IP address.
 2. On the PC (same network, UDP 8888 open):
    ```bash

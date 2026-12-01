@@ -2,7 +2,7 @@
 
     ros2 launch armada_simulation spawn_robot.launch.py robot_name:=armada3 x:=1.0 y:=0.5 yaw:=1.57
 
-Côté ROS, le robot expose la même interface que le robot réel (voir armada_ros/README.md), dans /<robot_name>/ :
+Côté ROS, le robot expose la même interface que le robot réel (voir armada_ros/armada_ros/README.md), dans /<robot_name>/ :
     cmd_vel, odom, scan, floor/range, imu/data, joint_states, robot_description (+ /tf global, frames <robot_name>/...)
 """
 import os
