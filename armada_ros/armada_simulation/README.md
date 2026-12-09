@@ -4,7 +4,7 @@ Gazebo (multi-robot) simulation of ARMADA. Each robot exposes **the same ROS int
 [armada_ros](../armada_ros/README.md#the-interface)): what you write here works on the real robot once
 `armada_esp_micro_ros.ino` is flashed.
 
-Meant for ROS 2 **Jazzy** + Gazebo **Harmonic** (Ubuntu 24.04), not tested yet. Not native Windows: use WSL2,
+Meant for ROS 2 **Jazzy** + Gazebo **Harmonic**. Not native Windows, but you can use WSL2,
 Docker or Linux.
 
 ## Install
@@ -39,8 +39,7 @@ ros2 run rqt_robot_steering rqt_robot_steering     # in the window, topic: /arma
 ros2 topic pub -r 10 /armada2/cmd_vel geometry_msgs/msg/Twist "{linear: {x: 0.1}, angular: {z: 0.5}}"
 ```
 
-`teleop_twist_keyboard` only publishes on each key press: the robot stops between the first press and the keyboard's
-auto-repeat, so driving is jerky.
+`teleop_twist_keyboard` can also be used, don't forget the namespace tho.
 
 See the sensors: `ros2 launch armada_ros view.launch.py robot_name:=armada1 use_sim_time:=true`
 
