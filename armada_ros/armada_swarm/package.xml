@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>armada_swarm</name>
+  <version>0.1.0</version>
+  <description>Contrôle décentralisé de swarm pour ARMADA : un noeud de comportement par robot, qui ne lit que les capteurs de CE robot et publie son cmd_vel.</description>
+  <maintainer email="erwan.martin666@gmail.com">Erwan</maintainer>
+  <license>GPL-3.0-only</license>
+
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>geometry_msgs</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+  <!-- seulement pour swarm_sim.launch.py ; behavior.launch.py (robots réels) n'en a pas besoin -->
+  <exec_depend>armada_simulation</exec_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

@@ -34,6 +34,12 @@ Once it is built and flashed, join the `ARMADA-XXXX` Wi-Fi network and open `htt
 
 ```
 Armada_robot/armada_esp/   firmware (open armada_esp.ino in the Arduino IDE)
+Armada_robot/armada_esp_micro_ros/  same robot driven by ROS 2 (micro-ROS) instead of the web page
+armada_ros/                everything ROS 2 (a colcon workspace sub-tree, built on the PC)
+  armada_description/      URDF + meshes
+  armada_ros/              ROS 2 interface, identical for the real and the simulated robot
+  armada_simulation/       Gazebo multi-robot simulation
+  armada_swarm/            decentralised swarm behaviours (one node per robot), e.g. `wiggle`
 tests/                     standalone hardware test sketches
 docs/                      guides
 images/                    CAD pictures and wiring diagram
