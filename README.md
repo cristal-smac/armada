@@ -2,11 +2,15 @@
 
 **A**utonomous **R**obots for **M**ulti**A**gent **D**istributed **A**rchitecture
 
+!!!!!!!! The assembly guide is coming, but not yet available !!!!!!!!!!!!!!!!!
+
 A small, low-cost differential-drive robot built around an ESP32, cheap enough to build in numbers for multi-robot
 experiments. You drive it from your phone through a web page served by the robot itself, and the code is structured
 to be plugged into ROS / micro-ROS later.
 
 ![3D model](images/3D_screen.png)
+
+
 
 ## What's on the robot
 
