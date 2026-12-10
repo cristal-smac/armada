@@ -14,6 +14,8 @@ to be plugged into ROS / micro-ROS later.
 ![Gazebo Sim](images/10robot_gazebo.gif)
 
 
+![Armada Real Robot](images/armada_reel.gif)
+
 ## What's on the robot
 
 - 2 wheels driven by Feetech STS3215 smart servos (12 V), plus a free caster
