@@ -31,10 +31,10 @@ Under active development. The wheels and the ToF ring work. The web page, floor 
 odometry are written but not yet tested on the robot. micro-ROS is a test sketch only; a BNO055 IMU is planned.
 
 ## Get started
-
-1. **[Hardware guide](docs/HARDWARE.md)**: parts and wiring.
-2. **[Software guide](docs/SOFTWARE.md)**: flash the ESP32 and drive the robot.
-3. **[Theory](docs/THEORY.md)**: how the robot works, in short.
+1. **[3D Parts](https://www.thingiverse.com/thing:7449224)** : 3D files can be downloaded here.
+2. **[Hardware guide](docs/HARDWARE.md)**: parts and wiring.
+3. **[Software guide](docs/SOFTWARE.md)**: flash the ESP32 and drive the robot.
+4. **[Theory](docs/THEORY.md)**: how the robot works, in short.
 
 Once it is built and flashed, join the `ARMADA-XXXX` Wi-Fi network and open `http://192.168.4.1`.
 
