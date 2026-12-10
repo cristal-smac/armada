@@ -9,7 +9,7 @@ experiments. You drive it from your phone through a web page served by the robot
 to be plugged into ROS / micro-ROS later.
 
 ![3D model](images/3D_screen.png)
-
+![Gazebo Sim](images/10robot_gazebo_gif)
 
 
 ## What's on the robot
